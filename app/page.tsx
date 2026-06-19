@@ -42,7 +42,7 @@ export default function Home() {
   const language = detectLanguage(code);
 
   return (
-    <main className="min-h-screen bg-gray-900 text-gray-100 font-mono p-6">
+    <main className="min-h-screen bg-gray-800 text-gray-100 font-mono p-6">
       <header className="mb-6">
         <h1 className="text-2xl font-bold text-green-400">CodePaste ✦</h1>
         <p className="text-sm text-gray-400 mt-1">
